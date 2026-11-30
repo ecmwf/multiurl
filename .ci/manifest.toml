@@ -28,3 +28,7 @@ python-version = "3.13"
 [[trigger-downstream]]
 repo = "ecmwf/earthkit-data"
 ref = "develop"
+
+[[trigger-downstream]]
+repo = "ecmwf/earthkit-geo"
+ref = "develop"
