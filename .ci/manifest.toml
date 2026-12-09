@@ -26,3 +26,11 @@ python-version = "3.12"
 
 [[matrix.test.include]]
 python-version = "3.13"
+
+[[trigger-downstream]]
+repo = "ecmwf/earthkit-data"
+ref = "develop"
+
+[[trigger-downstream]]
+repo = "ecmwf/earthkit-geo"
+ref = "develop"
